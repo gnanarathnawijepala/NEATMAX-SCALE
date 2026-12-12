@@ -1885,6 +1885,100 @@
             .modal-content-box { padding: 20px; }
             .cart-drawer { width: 320px; }
         }
+    
+        /* Targeted Zoom-Out / Full-View Fix for scale16, scale17, scale19, ins, scale3, scale4, scale5, scale6, scale7, scale20, scale21, and HANGING50 */
+        .product-card[data-image*="scale16"] .product-image-container,
+        .product-card[data-image*="scale17"] .product-image-container,
+        .product-card[data-image*="scale19"] .product-image-container,
+        .product-card[data-image*="ins.jpg"] .product-image-container,
+        .product-card[data-image*="scale3.jpg"] .product-image-container,
+        .product-card[data-image*="scale4.jpg"] .product-image-container,
+        .product-card[data-image*="scale5.jpeg"] .product-image-container,
+        .product-card[data-image*="scale6.jpg"] .product-image-container,
+        .product-card[data-image*="scale7.jpg"] .product-image-container,
+        .product-card[data-image*="scale20.jpeg"] .product-image-container,
+        .product-card[data-image*="scale21.jpeg"] .product-image-container,
+        .product-card[data-image*="HANGING50"] .product-image-container {
+            background: #ffffff;
+            padding: 16px;
+            height: 290px;
+        }
+
+        [data-theme="dark"] .product-card[data-image*="scale16"] .product-image-container,
+        [data-theme="dark"] .product-card[data-image*="scale17"] .product-image-container,
+        [data-theme="dark"] .product-card[data-image*="scale19"] .product-image-container,
+        [data-theme="dark"] .product-card[data-image*="ins.jpg"] .product-image-container,
+        [data-theme="dark"] .product-card[data-image*="scale3.jpg"] .product-image-container,
+        [data-theme="dark"] .product-card[data-image*="scale4.jpg"] .product-image-container,
+        [data-theme="dark"] .product-card[data-image*="scale5.jpeg"] .product-image-container,
+        [data-theme="dark"] .product-card[data-image*="scale6.jpg"] .product-image-container,
+        [data-theme="dark"] .product-card[data-image*="scale7.jpg"] .product-image-container,
+        [data-theme="dark"] .product-card[data-image*="scale20.jpeg"] .product-image-container,
+        [data-theme="dark"] .product-card[data-image*="scale21.jpeg"] .product-image-container,
+        [data-theme="dark"] .product-card[data-image*="HANGING50"] .product-image-container {
+            background: #1e293b;
+        }
+
+        .product-card[data-image*="scale16"] .product-image-container img,
+        .product-card[data-image*="scale17"] .product-image-container img,
+        .product-card[data-image*="scale19"] .product-image-container img,
+        .product-card[data-image*="ins.jpg"] .product-image-container img,
+        .product-card[data-image*="scale3.jpg"] .product-image-container img,
+        .product-card[data-image*="scale4.jpg"] .product-image-container img,
+        .product-card[data-image*="scale5.jpeg"] .product-image-container img,
+        .product-card[data-image*="scale6.jpg"] .product-image-container img,
+        .product-card[data-image*="scale7.jpg"] .product-image-container img,
+        .product-card[data-image*="scale20.jpeg"] .product-image-container img,
+        .product-card[data-image*="scale21.jpeg"] .product-image-container img,
+        .product-card[data-image*="HANGING50"] .product-image-container img {
+            object-fit: contain;
+            transform: scale(0.92);
+        }
+
+        .product-card[data-image*="scale16"]:hover .product-image-container img,
+        .product-card[data-image*="scale17"]:hover .product-image-container img,
+        .product-card[data-image*="scale19"]:hover .product-image-container img,
+        .product-card[data-image*="ins.jpg"]:hover .product-image-container img,
+        .product-card[data-image*="scale3.jpg"]:hover .product-image-container img,
+        .product-card[data-image*="scale4.jpg"]:hover .product-image-container img,
+        .product-card[data-image*="scale5.jpeg"]:hover .product-image-container img,
+        .product-card[data-image*="scale6.jpg"]:hover .product-image-container img,
+        .product-card[data-image*="scale7.jpg"]:hover .product-image-container img,
+        .product-card[data-image*="scale20.jpeg"]:hover .product-image-container img,
+        .product-card[data-image*="scale21.jpeg"]:hover .product-image-container img,
+        .product-card[data-image*="HANGING50"]:hover .product-image-container img {
+            transform: scale(1.0);
+        }
+
+        .modal-image-box.zoom-out-target {
+            padding: 24px;
+            min-height: 380px;
+        }
+
+        .modal-image-box.zoom-out-target img {
+            object-fit: contain;
+            max-height: 420px;
+            transform: scale(0.94);
+        }
+
+        @media (max-width: 768px) {
+            .product-card[data-image*="scale16"] .product-image-container,
+            .product-card[data-image*="scale17"] .product-image-container,
+            .product-card[data-image*="scale19"] .product-image-container,
+            .product-card[data-image*="ins.jpg"] .product-image-container,
+            .product-card[data-image*="scale3.jpg"] .product-image-container,
+            .product-card[data-image*="scale4.jpg"] .product-image-container,
+            .product-card[data-image*="scale5.jpeg"] .product-image-container,
+            .product-card[data-image*="scale6.jpg"] .product-image-container,
+            .product-card[data-image*="scale7.jpg"] .product-image-container,
+            .product-card[data-image*="scale20.jpeg"] .product-image-container,
+            .product-card[data-image*="scale21.jpeg"] .product-image-container,
+            .product-card[data-image*="HANGING50"] .product-image-container {
+                height: 195px;
+                padding: 10px;
+            }
+        }
+
     </style>
 </head>
 <body>
@@ -2014,8 +2108,8 @@
             </div>
 
             <div class="card-grid">
-                
-                <div class="product-card" data-aos="fade-up" data-aos-delay="100"
+
+<div class="product-card" data-aos="fade-up" data-aos-delay="100"
                      data-id="1"
                      data-category="commercial"
                      data-title="Royal - 15kg Scale" 
@@ -2057,7 +2151,7 @@
                     </div>
                 </div>
 
-                <div class="product-card" data-aos="fade-up" data-aos-delay="120"
+<div class="product-card" data-aos="fade-up" data-aos-delay="120"
                      data-id="2"
                      data-category="commercial"
                      data-title="ALDA - 30kg Scale" 
@@ -2096,7 +2190,7 @@
                     </div>
                 </div>
 
-                <div class="product-card" data-aos="fade-up" data-aos-delay="300"
+<div class="product-card" data-aos="fade-up" data-aos-delay="300"
                      data-id="3"
                      data-category="domestic"
                      data-title="JHAFZYS - 40kg Scale" 
@@ -2110,7 +2204,7 @@
                     
                     <div class="product-image-container">
                         <div class="badge-container">
-                            <span class="animated-badge badge-discount"><i class="fa-solid fa-percent"></i> 6% OFF</span>
+                            <span class="animated-badge badge-discount"><i class="fa-solid fa-percent"></i> 9% OFF</span>
                             <span class="animated-badge badge-hotdeal"><i class="fa-solid fa-fire"></i> HOT DEAL</span>
                             <span class="animated-badge badge-warranty"><i class="fa-solid fa-shield-check"></i> 3M WARRANTY</span>
                         </div>
@@ -2125,7 +2219,7 @@
                             <h3 class="product-title">JHAFZYS - 40kg</h3>
                             <p class="product-description">Ideal compact scale for house working and domestic weighing tasks.</p>
                             <div class="price-box">
-                                <span class="product-price">Rs. 8,000</span>
+                                <span class="product-price">Rs. 7,000</span>
                                 <span class="old-price">Rs. 8,500</span>
                             </div>
                         </div>
@@ -2138,12 +2232,12 @@
                     </div>
                 </div>
 
-                <div class="product-card" data-aos="fade-up" data-aos-delay="400"
+<div class="product-card" data-aos="fade-up" data-aos-delay="400"
                      data-id="4"
                      data-category="domestic"
                      data-title="HANA - 40kg Scale" 
-                     data-price="Rs. 8,000" 
-                     data-rawprice="8000"
+                     data-price="Rs. 7,000" 
+                     data-rawprice="7000"
                      data-oldprice="Rs. 9,000"
                      data-image="scale1.jpg" 
                      data-description="Reliable compact weighing scale designed for house working and domestic tasks."
@@ -2152,7 +2246,7 @@
                     
                     <div class="product-image-container">
                         <div class="badge-container">
-                            <span class="animated-badge badge-discount"><i class="fa-solid fa-percent"></i> 10% OFF</span>
+                            <span class="animated-badge badge-discount"><i class="fa-solid fa-percent"></i> 14% OFF</span>
                             <span class="animated-badge badge-warranty"><i class="fa-solid fa-shield-check"></i> 3M WARRANTY</span>
                         </div>
                         <img src="scale1.jpg" alt="HANA-40kg Scale">
@@ -2166,7 +2260,7 @@
                             <h3 class="product-title">HANA - 40kg</h3>
                             <p class="product-description">Compact scale ideal for house working and everyday weighing needs.</p>
                             <div class="price-box">
-                                <span class="product-price">Rs. 8,000</span>
+                                <span class="product-price">Rs. 7,000</span>
                                 <span class="old-price">Rs. 9,000</span>
                             </div>
                         </div>
@@ -2179,7 +2273,7 @@
                     </div>
                 </div>
 
-                <div class="product-card" data-aos="fade-up" data-aos-delay="150"
+<div class="product-card" data-aos="fade-up" data-aos-delay="150"
                      data-id="5"
                      data-category="commercial"
                      data-title="ALDA - 15kg/2g Scale" 
@@ -2218,13 +2312,13 @@
                     </div>
                 </div>
 
-                <div class="product-card" data-aos="fade-up" data-aos-delay="180"
+<div class="product-card" data-aos="fade-up" data-aos-delay="180"
                      data-id="6"
                      data-category="domestic"
                      data-title="JHAFZYS - 150kg Scale" 
                      data-price="Rs. 16,000" 
                      data-rawprice="16000"
-                     data-image="JHAFZYS150.jpeg" 
+                     data-image="scale16.jpeg" 
                      data-description="Reliable platform scale designed for house working and domestic heavy-duty tasks."
                      data-specs="150kg Max Capacity | For House Working | Robust Build | 3 Months Warranty"
                      data-wa="https://wa.me/94778122654?text=Hi,%20I'm%20interested%20in%20buying%20the%20JHAFZYS-150kg%20scale%20(Rs.%2016,000).">
@@ -2233,7 +2327,7 @@
                         <div class="badge-container">
                             <span class="animated-badge badge-warranty"><i class="fa-solid fa-shield-check"></i> 3M WARRANTY</span>
                         </div>
-                        <img src="JHAFZYS150.jpeg" alt="JHAFZYS - 150kg Scale">
+                        <img src="scale16.jpeg" alt="JHAFZYS - 150kg Scale">
                         <div class="quick-view-overlay">
                             <span class="quick-view-btn"><i class="fa-solid fa-eye"></i> Quick View</span>
                         </div>
@@ -2244,7 +2338,7 @@
                             <h3 class="product-title">JHAFZYS - 150kg</h3>
                             <p class="product-description">Reliable platform scale designed for house working and domestic heavy-duty tasks.</p>
                             <div class="price-box">
-                                <span class="product-price">Rs. 16,000</span>
+                                <span class="product-price">Rs. 15,000</span>
                             </div>
                         </div>
                         <div class="product-action-btns">
@@ -2256,7 +2350,46 @@
                     </div>
                 </div>
 
-                <div class="product-card" data-aos="fade-up" data-aos-delay="200"
+<div class="product-card" data-aos="fade-up" data-aos-delay="190"
+                     data-id="19"
+                     data-category="domestic"
+                     data-title="HANA - 300kg Scale" 
+                     data-price="Rs. 16,000" 
+                     data-rawprice="16000"
+                     data-image="scale17.jpeg" 
+                     data-description="Heavy-duty domestic platform scale with 300kg capacity, bright backlit green LCD displays, durable textured steel platform, and built-in rechargeable battery for household and estate weighing."
+                     data-specs="300kg Max Capacity | Domestic Platform Scale | Bright Backlit LCD Display | Heavy-Duty Anti-Slip Steel Platform | Built-in Rechargeable Battery | 3 Months Warranty"
+                     data-wa="https://wa.me/94778122654?text=Hi,%20I'm%20interested%20in%20buying%20the%20HANA-300kg%20scale%20(Rs.%2016,000).">
+                    
+                    <div class="product-image-container">
+                        <div class="badge-container">
+                            <span class="animated-badge badge-bestseller"><i class="fa-solid fa-weight-scale"></i> 300KG PLATFORM</span>
+                            <span class="animated-badge badge-warranty"><i class="fa-solid fa-shield-check"></i> 3M WARRANTY</span>
+                        </div>
+                        <img src="scale17.jpeg" alt="HANA - 300kg Scale">
+                        <div class="quick-view-overlay">
+                            <span class="quick-view-btn"><i class="fa-solid fa-eye"></i> Quick View</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div>
+                            <span class="product-tag"><i class="fa-solid fa-scale-unbalanced"></i> Domestic Scale</span>
+                            <h3 class="product-title">HANA - 300kg</h3>
+                            <p class="product-description">Heavy-duty 300kg domestic platform scale with bright digital display and durable steel deck for everyday heavy weighing.</p>
+                            <div class="price-box">
+                                <span class="product-price">Rs. 16,000</span>
+                            </div>
+                        </div>
+                        <div class="product-action-btns">
+                            <button class="btn-add-cart"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                            <a href="https://wa.me/94778122654?text=Hi,%20I'm%20interested%20in%20buying%20the%20HANA-300kg%20scale%20(Rs.%2016,000)." target="_blank" class="btn-inquire" title="Order on WhatsApp">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+<div class="product-card" data-aos="fade-up" data-aos-delay="200"
                      data-id="7"
                      data-category="industrial"
                      data-title="SOLID - 150kg Industrial Scale" 
@@ -2298,7 +2431,85 @@
                     </div>
                 </div>
 
-                <div class="product-card" data-aos="fade-up" data-aos-delay="100"
+<div class="product-card" data-aos="fade-up" data-aos-delay="210"
+                     data-id="20"
+                     data-category="commercial"
+                     data-title="Cash Register" 
+                     data-price="Rs. 75,000" 
+                     data-rawprice="75000"
+                     data-image="scale18.jpeg" 
+                     data-description="Electronic POS cash register featuring an integrated high-speed thermal receipt printer, clear operator LCD display, programmable department keys, and a secure lockable heavy-duty metal cash drawer."
+                     data-specs="Built-in Thermal Receipt Printer | Secure Lockable Cash Drawer | Clear Operator LCD Display | Multi-Department Programmable Keys | Ideal for Retail & Supermarkets"
+                     data-wa="https://wa.me/94778122654?text=Hi,%20I'm%20interested%20in%20buying%20the%20Cash%20Register%20(Rs.%2075,000).">
+                    
+                    <div class="product-image-container">
+                        <div class="badge-container">
+                            <span class="animated-badge badge-bestseller"><i class="fa-solid fa-cash-register"></i> POS SYSTEM</span>
+                            <span class="animated-badge badge-warranty"><i class="fa-solid fa-shield-check"></i> 1Y WARRANTY</span>
+                        </div>
+                        <img src="scale18.jpeg" alt="Cash Register">
+                        <div class="quick-view-overlay">
+                            <span class="quick-view-btn"><i class="fa-solid fa-eye"></i> Quick View</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div>
+                            <span class="product-tag"><i class="fa-solid fa-cash-register"></i> POS & Billing</span>
+                            <h3 class="product-title">Cash Register</h3>
+                            <p class="product-description">Electronic cash register with built-in thermal receipt printer, LCD display, and secure lockable cash drawer for fast checkout.</p>
+                            <div class="price-box">
+                                <span class="product-price">Rs. 75,000</span>
+                            </div>
+                        </div>
+                        <div class="product-action-btns">
+                            <button class="btn-add-cart"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                            <a href="https://wa.me/94778122654?text=Hi,%20I'm%20interested%20in%20buying%20the%20Cash%20Register%20(Rs.%2075,000)." target="_blank" class="btn-inquire" title="Order on WhatsApp">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+<div class="product-card" data-aos="fade-up" data-aos-delay="220"
+                     data-id="21"
+                     data-category="commercial"
+                     data-title="Bill Printing Scale" 
+                     data-price="Rs. 95,000" 
+                     data-rawprice="95000"
+                     data-image="scale19.jpg" 
+                     data-description="Commercial electronic bill and label printing scale featuring an integrated thermal printer, 84 direct PLU shortcut keys, stainless steel weighing pan, and dual pole LED displays for supermarkets and retail stores."
+                     data-specs="Built-in Thermal Receipt & Label Printer | 84 Direct PLU Shortcut Keys | Dual Pole LED Displays | Stainless Steel Weighing Platform | Ideal for Supermarkets & Grocery Stores"
+                     data-wa="https://wa.me/94778122654?text=Hi,%20I'm%20interested%20in%20buying%20the%20Bill%20Printing%20Scale%20(Rs.%2095,000).">
+                    
+                    <div class="product-image-container">
+                        <div class="badge-container">
+                            <span class="animated-badge badge-hotdeal"><i class="fa-solid fa-print"></i> THERMAL PRINTER</span>
+                            <span class="animated-badge badge-warranty"><i class="fa-solid fa-shield-check"></i> 1Y WARRANTY</span>
+                        </div>
+                        <img src="scale19.jpg" alt="Bill Printing Scale">
+                        <div class="quick-view-overlay">
+                            <span class="quick-view-btn"><i class="fa-solid fa-eye"></i> Quick View</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div>
+                            <span class="product-tag"><i class="fa-solid fa-print"></i> Commercial Scale</span>
+                            <h3 class="product-title">Bill Printing Scale</h3>
+                            <p class="product-description">Commercial electronic scale with built-in thermal bill printer, PLU memory keys, and pole display for fast retail billing.</p>
+                            <div class="price-box">
+                                <span class="product-price">Rs. 95,000</span>
+                            </div>
+                        </div>
+                        <div class="product-action-btns">
+                            <button class="btn-add-cart"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                            <a href="https://wa.me/94778122654?text=Hi,%20I'm%20interested%20in%20buying%20the%20Bill%20Printing%20Scale%20(Rs.%2095,000)." target="_blank" class="btn-inquire" title="Order on WhatsApp">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+<div class="product-card" data-aos="fade-up" data-aos-delay="100"
                      data-id="8"
                      data-category="kitchen"
                      data-title="Pocket Scale - Jewellery (600g)" 
@@ -2324,7 +2535,7 @@
                             <h3 class="product-title">Pocket Scale - Jewellery (600g)</h3>
                             <p class="product-description">Precision down to the milligram. Engineered for accurate gold, gemstone, and precious metal measurements you can completely trust.</p>
                             <div class="price-box">
-                                <span class="product-price">Rs. 2,400</span>
+                                <span class="product-price">Rs. 2,000</span>
                             </div>
                         </div>
                         <div class="product-action-btns">
@@ -2336,7 +2547,160 @@
                     </div>
                 </div>
 
-                <div class="product-card" data-aos="fade-up" data-aos-delay="220"
+<div class="product-card" data-aos="fade-up" data-aos-delay="380"
+                     data-id="25"
+                     data-category="kitchen"
+                     data-title="Kitchen Manual - 5kg" 
+                     data-price="Rs. 1,400" 
+                     data-rawprice="1400"
+                     data-image="scale20.jpeg" 
+                     data-description="Lightweight manual analog kitchen scale with 5kg capacity, deep detachable weighing tray, and easy-to-read dial for everyday home cooking and baking without batteries."
+                     data-specs="5kg Max Capacity (40g Graduation) | Deep Detachable Weighing Tray | Easy-to-Read Analog Dial | Zero-Adjust Wheel | No Battery Required"
+                     data-wa="https://wa.me/94778122654?text=Hi,%20I'm%20interested%20in%20buying%20the%20Kitchen%20Manual%205kg%20scale%20(Rs.%201,400).">
+                    
+                    <div class="product-image-container">
+                        <div class="badge-container">
+                            <span class="animated-badge badge-bestseller"><i class="fa-solid fa-utensils"></i> KITCHEN MANUAL</span>
+                        </div>
+                        <img src="scale20.jpeg" alt="Kitchen Manual - 5kg">
+                        <div class="quick-view-overlay">
+                            <span class="quick-view-btn"><i class="fa-solid fa-eye"></i> Quick View</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div>
+                            <span class="product-tag"><i class="fa-solid fa-utensils"></i> Kitchen Scale</span>
+                            <h3 class="product-title">Kitchen Manual - 5kg</h3>
+                            <p class="product-description">Compact manual analog kitchen scale with 5kg capacity and deep weighing bowl for everyday home cooking and baking.</p>
+                            <div class="price-box">
+                                <span class="product-price">Rs. 1,400</span>
+                            </div>
+                        </div>
+                        <div class="product-action-btns">
+                            <button class="btn-add-cart"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                            <a href="https://wa.me/94778122654?text=Hi,%20I'm%20interested%20in%20buying%20the%20Kitchen%20Manual%205kg%20scale%20(Rs.%201,400)." target="_blank" class="btn-inquire" title="Order on WhatsApp">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+<div class="product-card" data-aos="fade-up" data-aos-delay="350"
+                     data-id="24"
+                     data-category="kitchen"
+                     data-title="Camry Table Top - 10kg" 
+                     data-price="Rs. 7,000" 
+                     data-rawprice="7000"
+                     data-image="scale5.jpeg" 
+                     data-description="Durable Camry mechanical table-top dial scale with 10kg capacity, removable stainless steel weighing pan, and clear analog dial for bakeries, kitchens, and retail counters."
+                     data-specs="10kg Max Capacity (50g Graduation) | Removable Stainless Steel Pan | Genuine Camry Mechanical Dial | Heavy-Duty Metal Body | Zero-Adjust Knob"
+                     data-wa="https://wa.me/94778122654?text=Hi,%20I'm%20interested%20in%20buying%20the%20Camry%20Table%20Top%2010kg%20scale%20(Rs.%207,000).">
+                    
+                    <div class="product-image-container">
+                        <div class="badge-container">
+                            <span class="animated-badge badge-bestseller"><i class="fa-solid fa-award"></i> CAMRY ORIGINAL</span>
+                        </div>
+                        <img src="scale5.jpeg" alt="Camry Table Top - 10kg">
+                        <div class="quick-view-overlay">
+                            <span class="quick-view-btn"><i class="fa-solid fa-eye"></i> Quick View</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div>
+                            <span class="product-tag"><i class="fa-solid fa-utensils"></i> Table Top Scale</span>
+                            <h3 class="product-title">Camry Table Top - 10kg</h3>
+                            <p class="product-description">Sturdy Camry mechanical table-top dial scale with 10kg capacity and stainless steel bowl for bakeries, kitchens, and shops.</p>
+                            <div class="price-box">
+                                <span class="product-price">Rs. 7,000</span>
+                            </div>
+                        </div>
+                        <div class="product-action-btns">
+                            <button class="btn-add-cart"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                            <a href="https://wa.me/94778122654?text=Hi,%20I'm%20interested%20in%20buying%20the%20Camry%20Table%20Top%2010kg%20scale%20(Rs.%207,000)." target="_blank" class="btn-inquire" title="Order on WhatsApp">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+<div class="product-card" data-aos="fade-up" data-aos-delay="220"
+                     data-id="23"
+                     data-category="hanging"
+                     data-title="Camry Hanging - 100kg" 
+                     data-price="Rs. 5,700" 
+                     data-rawprice="5700"
+                     data-image="scale21.jpeg" 
+                     data-description="Heavy-duty Camry mechanical dial hanging scale with 100kg capacity, clear dual-unit easy-to-read dial face, and dual S-hooks for agricultural, commercial, and industrial loads."
+                     data-specs="100kg Max Capacity (500g Graduation) | Genuine Camry Mechanical Dial | Heavy-Duty Top & Bottom S-Hooks | Durable Metal Casing | No Battery Required"
+                     data-wa="https://wa.me/94778122654?text=Hi,%20I'm%20interested%20in%20buying%20the%20Camry%20Hanging%20100kg%20scale%20(Rs.%205,700).">
+                    
+                    <div class="product-image-container">
+                        <div class="badge-container">
+                            <span class="animated-badge badge-bestseller"><i class="fa-solid fa-award"></i> CAMRY ORIGINAL</span>
+                            <span class="animated-badge badge-hotdeal"><i class="fa-solid fa-fire"></i> 100KG MAX</span>
+                        </div>
+                        <img src="scale21.jpeg" alt="Camry Hanging - 100kg">
+                        <div class="quick-view-overlay">
+                            <span class="quick-view-btn"><i class="fa-solid fa-eye"></i> Quick View</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div>
+                            <span class="product-tag"><i class="fa-solid fa-weight-scale"></i> Hanging Scale</span>
+                            <h3 class="product-title">Camry Hanging - 100kg</h3>
+                            <p class="product-description">Heavy-duty Camry mechanical dial hanging scale with 100kg capacity and dual S-hooks for reliable commercial and agricultural weighing.</p>
+                            <div class="price-box">
+                                <span class="product-price">Rs. 5,700</span>
+                            </div>
+                        </div>
+                        <div class="product-action-btns">
+                            <button class="btn-add-cart"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                            <a href="https://wa.me/94778122654?text=Hi,%20I'm%20interested%20in%20buying%20the%20Camry%20Hanging%20100kg%20scale%20(Rs.%205,700)." target="_blank" class="btn-inquire" title="Order on WhatsApp">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+<div class="product-card" data-aos="fade-up" data-aos-delay="200"
+                     data-id="22"
+                     data-category="hanging"
+                     data-title="Pocket Scale (Hanging) - 50kg" 
+                     data-price="Rs. 1,000" 
+                     data-rawprice="1000"
+                     data-image="scale3.jpg" 
+                     data-description="Compact digital pocket hanging scale with 50kg max capacity, bright LCD display, tare function, and sturdy stainless steel hook for luggage, fishing, and portable weighing."
+                     data-specs="50kg Max Capacity | Digital LCD Display | Tare & Unit Conversion Functions | Sturdy Stainless Steel Hook | Compact & Portable Design"
+                     data-wa="https://wa.me/94778122654?text=Hi,%20I'm%20interested%20in%20buying%20the%20Pocket%20Scale%20(Hanging)%2050kg%20(Rs.%201,000).">
+                    
+                    <div class="product-image-container">
+                        <div class="badge-container">
+                            <span class="animated-badge badge-hotdeal"><i class="fa-solid fa-fire"></i> 50KG DIGITAL</span>
+                        </div>
+                        <img src="scale3.jpg" alt="Pocket Scale (Hanging) - 50kg">
+                        <div class="quick-view-overlay">
+                            <span class="quick-view-btn"><i class="fa-solid fa-eye"></i> Quick View</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div>
+                            <span class="product-tag"><i class="fa-solid fa-weight-scale"></i> Hanging Scale</span>
+                            <h3 class="product-title">Pocket Scale (Hanging) - 50kg</h3>
+                            <p class="product-description">Compact digital pocket hanging scale with 50kg max capacity, clear LCD display, and heavy-duty hook for luggage and portable weighing.</p>
+                            <div class="price-box">
+                                <span class="product-price">Rs. 1,000</span>
+                            </div>
+                        </div>
+                        <div class="product-action-btns">
+                            <button class="btn-add-cart"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                            <a href="https://wa.me/94778122654?text=Hi,%20I'm%20interested%20in%20buying%20the%20Pocket%20Scale%20(Hanging)%2050kg%20(Rs.%201,000)." target="_blank" class="btn-inquire" title="Order on WhatsApp">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+<div class="product-card" data-aos="fade-up" data-aos-delay="220"
                      data-id="9"
                      data-category="hanging"
                      data-title="Crane - 300kg" 
@@ -2374,7 +2738,7 @@
                     </div>
                 </div>
 
-                <div class="product-card" data-aos="fade-up" data-aos-delay="200"
+<div class="product-card" data-aos="fade-up" data-aos-delay="200"
                      data-id="10"
                      data-category="hanging"
                      data-title="Hanging White - 100kg" 
@@ -2412,7 +2776,7 @@
                     </div>
                 </div>
 
-                <div class="product-card" data-aos="fade-up" data-aos-delay="250"
+<div class="product-card" data-aos="fade-up" data-aos-delay="250"
                      data-id="11"
                      data-category="hanging"
                      data-title="Hanging Gold - 50kg" 
@@ -2450,7 +2814,7 @@
                     </div>
                 </div>
 
-                <div class="product-card" data-aos="fade-up" data-aos-delay="300"
+<div class="product-card" data-aos="fade-up" data-aos-delay="300"
                      data-id="12"
                      data-category="hanging"
                      data-title="Hanging Gold - 100kg" 
@@ -2488,7 +2852,7 @@
                     </div>
                 </div>
 
-                <div class="product-card" data-aos="fade-up" data-aos-delay="400"
+<div class="product-card" data-aos="fade-up" data-aos-delay="400"
                      data-id="13"
                      data-category="kitchen"
                      data-title="Kitchen Scale - 10kg" 
@@ -2526,7 +2890,7 @@
                     </div>
                 </div>
 
-                <div class="product-card" data-aos="fade-up" data-aos-delay="500"
+<div class="product-card" data-aos="fade-up" data-aos-delay="500"
                      data-id="14"
                      data-category="kitchen"
                      data-title="Kitchen Scale - 10Kg" 
@@ -2552,7 +2916,7 @@
                             <h3 class="product-title">Kitchen Scale - 10Kg</h3>
                             <p class="product-description">Suitable for kitchen, max 10kg capacity for everyday food and ingredient measurements.</p>
                             <div class="price-box">
-                                <span class="product-price">Rs. 1,100</span>
+                                <span class="product-price">Rs.900 </span>
                             </div>
                         </div>
                         <div class="product-action-btns">
@@ -2564,7 +2928,7 @@
                     </div>
                 </div>
 
-                <div class="product-card" data-aos="fade-up" data-aos-delay="600"
+<div class="product-card" data-aos="fade-up" data-aos-delay="600"
                      data-id="15"
                      data-category="domestic"
                      data-title="Camry Bath - Manual" 
@@ -2590,7 +2954,7 @@
                             <h3 class="product-title">Camry Bath - Manual</h3>
                             <p class="product-description">Designed for tracking your daily body weight accurately to maintain a healthy lifestyle.</p>
                             <div class="price-box">
-                                <span class="product-price">Rs. 3,200</span>
+                                <span class="product-price">Rs. 2,500</span>
                             </div>
                         </div>
                         <div class="product-action-btns">
@@ -2602,12 +2966,12 @@
                     </div>
                 </div>
 
-                <div class="product-card" data-aos="fade-up" data-aos-delay="650"
+<div class="product-card" data-aos="fade-up" data-aos-delay="650"
                      data-id="16"
                      data-category="domestic"
                      data-title="Camry Bath - Electric" 
-                     data-price="Rs. 3,600" 
-                     data-rawprice="3600"
+                     data-price="Rs. 3,000" 
+                     data-rawprice="3000"
                      data-image="CAMRYBATH.jpeg" 
                      data-description="High-efficiency digital bathroom scale engineered with ultra-precise strain gauge sensors, tempered glass surface, and instant LCD auto-readings for smart personal health tracking."
                      data-specs="180kg Max Capacity | Ultra-Precision Sensors | Backlit Digital LCD Display | Heavy-Duty Tempered Glass | Auto Step-On & Off Efficiency"
@@ -2629,7 +2993,7 @@
                             <h3 class="product-title">Camry Bath - Electric</h3>
                             <p class="product-description">High-efficiency digital bathroom scale with instant LCD auto-readings for smart personal health tracking.</p>
                             <div class="price-box">
-                                <span class="product-price">Rs. 3,600</span>
+                                <span class="product-price">Rs. 3,000</span>
                             </div>
                         </div>
                         <div class="product-action-btns">
@@ -2641,7 +3005,7 @@
                     </div>
                 </div>
 
-                <div class="product-card" data-aos="fade-up" data-aos-delay="700"
+<div class="product-card" data-aos="fade-up" data-aos-delay="700"
                      data-id="17"
                      data-category="calculator"
                      data-title="Calculator- Small" 
@@ -2680,7 +3044,7 @@
                     </div>
                 </div>
 
-                <div class="product-card" data-aos="fade-up" data-aos-delay="750"
+<div class="product-card" data-aos="fade-up" data-aos-delay="750"
                      data-id="18"
                      data-category="calculator"
                      data-title="Calculator-Large" 
@@ -2934,12 +3298,12 @@
                     <span class="btn-action">Message</span>
                 </a>
 
-                <a href="mailto:wmtscale@gmail.com" class="contact-card" data-aos="fade-up" data-aos-delay="300">
+                <a href="mailto:neatmaxscale@gmail.com" class="contact-card" data-aos="fade-up" data-aos-delay="300">
                     <div class="icon-box" style="background: #EA4335;">
                         <i class="fa-solid fa-envelope"></i>
                     </div>
                     <h3>Email Support</h3>
-                    <div class="contact-val">wmtscale@gmail.com</div>
+                    <div class="contact-val">neatmaxscale@gmail.com</div>
                     <span class="btn-action">Email Us</span>
                 </a>
 
@@ -3326,6 +3690,12 @@
                     modalOldPrice.style.display = 'none';
                 }
                 modalImg.src = image;
+                const modalImgBox = document.querySelector('.modal-image-box');
+                if (/scale16|scale17|scale19|ins\.jpg|scale3\.jpg|scale4\.jpg|scale5\.jpeg|scale6\.jpg|scale7\.jpg|scale20\.jpeg|scale21\.jpeg|HANGING50/i.test(image)) {
+                    modalImgBox.classList.add('zoom-out-target');
+                } else {
+                    modalImgBox.classList.remove('zoom-out-target');
+                }
                 modalDesc.textContent = desc;
                 modalWaBtn.href = waUrl;
 
